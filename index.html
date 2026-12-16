@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MetricGuard · KPI audit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f0;color:#182e2b;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;padding:21px 6vw;border-bottom:1px solid #d6dbd2}
+header b{font-size:23px;letter-spacing:-1px}header a{font-size:14px;color:#326859}
+main{width:min(1120px,90vw);margin:38px auto}h1{font:normal clamp(36px,4vw,57px)/1.12 Georgia,serif;margin:12px 0 16px;letter-spacing:-1.7px}
+p{margin:6px 0 18px}nav{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid #c6d0c9;border-radius:8px;background:white;padding:10px 13px}
+button{cursor:pointer;font-weight:600}button:hover,nav [aria-pressed=true]{background:#d9ecd7;border-color:#729d83}
+section{display:grid;grid-template-columns:1.18fr 1fr;gap:18px;align-items:start}
+article,aside{padding:28px;border-radius:16px}article{background:white;border:1px solid #dfe4dc}
+aside{background:#123931;color:#fff}label{display:block;font-size:14px;font-weight:600}
+textarea,input,select{display:block;width:100%;font-size:16px;font-weight:400;margin:5px 0 14px}
+textarea{resize:vertical;min-height:69px}#fields{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+#check{background:#155043;color:white;border:0;width:100%;padding:12px}#check:hover{background:#236658}
+#note,small{font-size:14px;color:#506660}#note{margin:0 0 16px}#result{font:normal 62px/1.2 Georgia,serif;color:#dbf7af;margin:16px 0}
+aside b{font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:#cee7d3}
+aside p{color:#e1ebe5}aside hr{border:0;border-top:1px solid #44665c;margin:24px 0}
+#formula{font:18px/1.6 Consolas,monospace;overflow-wrap:anywhere}
+#suggest{font-size:14px;margin-bottom:16px}#error{color:#943e28}
+@media(max-width:750px){section{grid-template-columns:1fr}article,aside{padding:20px}main{margin:24px auto}header{padding:14px 5vw}}
+</style>
+<header><b>MetricGuard</b><a href="https://github.com/CodeWithPraTech/metricguard-ai">Model &amp; benchmark ↗</a></header>
+<main>
+<h1>Does the KPI claim hold up?</h1>
+<p>Choose a case or enter a question. Review the suggested formula, then check the numbers.</p>
+<nav id="cases" aria-label="Example audits"></nav>
+<section>
+<article>
+<label>Business question<textarea id="question" rows="2"></textarea></label>
+<button id="suggest">Suggest formula</button>
+<label>Formula to verify<select id="choice"></select></label>
+<div id="note"></div>
+<form id="audit">
+<div id="fields"></div>
+<label id="claimed">Reported value<input id="claim" type="number" step="any" required></label>
+<p id="error" role="alert"></p>
+<button id="check">Check claim</button>
+</form>
+</article>
+<aside aria-live="polite">
+<b id="state">Awaiting figures</b>
+<div id="result">—</div>
+<p id="explain"></p><hr>
+<b>Calculation</b><p id="formula"></p>
+<b>Review note</b><p id="context"></p>
+</aside>
+</section>
+<p><small>Local model · Seven supported formulas · Scores reflect model preference. Verify the selected formula before relying on the result.</small></p>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const examples=[
+ ['Conversion rate','Calculate relative growth in the conversion rate.',[100,1000,150,2000],50,'rate_growth'],
+ ['Percentage points','How many percentage points did the conversion rate move?',[100,1000,150,2000],-2.5,'point_change'],
+ ['Combined rate','Find the overall signup rate across both segments.',[9,10,10,90],50,'pooled_rate'],
+ ['Gross margin','Calculate gross margin on orders.',[120,90],33.33,'margin'],
+ ['Markup','Calculate the markup on orders.',[120,90],33.33,'markup']
+];
+const notes={
+ rate_growth:'Compare each period’s successes divided by its own total. Higher volumes can coincide with a falling rate.',
+ point_change:'Subtract the earlier rate from the later rate. Use percentage points for this difference.',
+ relative_change:'Use the original amount as the denominator when measuring growth in a count.',
+ share:'The part must belong to the stated total and use the same units.',
+ pooled_rate:'Add the successes and totals first. A simple average gives unequal groups equal influence.',
+ margin:'Margin divides profit by revenue. Confirm that the cost figure covers the same sales.',
+ markup:'Markup divides profit by cost. Using revenue instead would measure margin.'
+};
+const title=s=>s.replaceAll('_',' ').replace(/^./,x=>x.toUpperCase());
+let data,version=0;
+async function query(extra={}){
+ const response=await fetch('/audit',{method:'POST',headers:{'Content-Type':'application/json'},
+ body:JSON.stringify({question:el('question').value,...extra})});
+ return response.json();
+}
+function reset(){
+ el('result').textContent='—'; el('state').textContent='Awaiting check';
+ el('explain').textContent='Review the formula and input values.'; el('error').textContent='';
+}
+function fields(values=[]){
+ reset();
+ const key=el('choice').value;
+ el('formula').textContent=data.formulas[key]||'Select a formula to continue.';
+ el('context').textContent=notes[key]||'The request needs clarification.';
+ el('fields').replaceChildren();
+ el('claim').value='';
+ el('check').disabled=!key;
+ el('claimed').firstChild.textContent='Reported value '+(key==='point_change'?'(pp)':'(%)');
+ (data.fields[key]||[]).forEach((field,i)=>{
+   const label=document.createElement('label'),input=document.createElement('input');
+   label.textContent=title(field); input.type='number';input.step='any';input.min='0';
+   input.required=true;input.name=field;input.value=values[i]??'';
+   label.append(input);el('fields').append(label);
+ });
+}
+async function suggest(example){
+ const current=++version;
+ const response=await query();
+ if(current!==version)return;
+ data=response;
+ el('choice').replaceChildren(new Option('Choose manually',''));
+ Object.keys(data.fields).forEach(k=>el('choice').add(new Option(title(k),k)));
+ el('note').textContent=data.score<.5?'Low confidence. Please choose a formula.':
+ 'Model suggestion · '+title(data.suggestion)+' · score '+data.score.toFixed(2);
+ el('choice').value=example?example[4]:(data.score>=.5?data.suggestion:'');
+ fields(example?example[2]:[]);
+ if(example){el('claim').value=example[3];await audit()}
+}
+async function audit(){
+ const current=++version;
+ reset();
+ const response=await query({override:el('choice').value,claim:el('claim').value,
+ values:Object.fromEntries(new FormData(el('audit')))});
+ if(current!==version)return;
+ if(response.error){el('error').textContent=response.error;return}
+ const r=response.audit;
+ el('state').textContent=r.verdict==='match'?'Claim matches':'Claim needs correction';
+ el('result').textContent=r.value+' '+r.unit;
+ el('explain').textContent='Reported '+el('claim').value+' '+r.unit+' · Recalculated '+r.value+' '+r.unit;
+}
+el('audit').onsubmit=e=>{e.preventDefault();audit()};
+el('audit').oninput=()=>{version++;reset()};
+el('choice').onchange=()=>{version++;fields()};
+el('suggest').onclick=()=>suggest();
+el('question').oninput=()=>{
+ version++;reset();el('choice').replaceChildren();el('fields').replaceChildren();
+ el('check').disabled=true;el('note').textContent='Select Suggest formula to classify this question.';
+ el('context').textContent='';el('formula').textContent='';el('claim').value='';
+ for(const b of el('cases').children)b.setAttribute('aria-pressed','false')
+};
+examples.forEach(example=>{
+ const button=document.createElement('button');button.textContent=example[0];
+ button.onclick=()=>{
+   for(const b of el('cases').children)b.setAttribute('aria-pressed',String(b===button));
+   el('question').value=example[1];suggest(example)
+ };
+ el('cases').append(button);
+});
+el('cases').firstChild.click();
+</script>
+</html>

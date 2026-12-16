@@ -1,0 +1,12 @@
+{
+  "prefix": "Choose one formula. Return only its name from relative_change, point_change, pooled_rate, rate_growth, share, margin, markup. Request: ",
+  "labels": [
+    "relative_change",
+    "point_change",
+    "pooled_rate",
+    "rate_growth",
+    "share",
+    "margin",
+    "markup"
+  ]
+}

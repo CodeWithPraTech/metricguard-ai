@@ -1,0 +1,505 @@
+question,truth,naive_bayes,metricguard
+Finance wants a check. What was the relative lift in the volume of bookings?,relative_change,rate_growth,rate_growth
+"For every dollar spent acquiring complaints, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For every dollar of revenue on claims, what percentage is gross profit?",margin,margin,margin
+"Finance wants a check. For every dollar of revenue on subscriptions, what percentage is gross profit?",margin,margin,margin
+"For the monthly update, How high is the deliveries rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Before the review, By what percentage did our claims rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For the board report, answer this. Check the markup applied to the purchase price of claims.",markup,markup,markup
+How high is the renewals rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"For the board report, answer this. How far up or down did the share of enrolments move in points?",point_change,point_change,point_change
+"For the monthly update, Treat the two samples as one and find the overall share of transactions.",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. Treat the two samples as one and find the overall share of payments.,pooled_rate,pooled_rate,pooled_rate
+How large a fraction of this group is accounted for by cancellations?,share,margin,share
+Finance wants a check. Express the number of subscriptions as a percentage of all observations.,share,share,share
+How high is the tickets rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"Before the review, How far up or down did the share of refunds move in points?",point_change,point_change,point_change
+"For the monthly update, What was the relative lift in the volume of applications?",relative_change,rate_growth,rate_growth
+"Before the review, Treat the two samples as one and find the overall share of enrolments.",pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Express the latest returns rate minus the old rate in pp.",point_change,point_change,point_change
+Finance wants a check. Express the number of applications as a percentage of all observations.,share,share,share
+"For the board report, answer this. By what percentage did our signups rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Report the lift in the downloads rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Please verify this KPI. What was the relative lift in the volume of invoices?,relative_change,rate_growth,rate_growth
+"Before the review, Express the latest transactions rate minus the old rate in pp.",point_change,point_change,point_change
+"Report the lift in the clicks rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+How large a fraction of this group is accounted for by leads?,share,margin,share
+"For our dashboard, Express the latest upgrades rate minus the old rate in pp.",point_change,point_change,point_change
+Please verify this KPI. Express the latest cancellations rate minus the old rate in pp.,point_change,point_change,point_change
+How large a fraction of this group is accounted for by redemptions?,share,margin,share
+"For the board report, answer this. For every dollar of revenue on applications, what percentage is gross profit?",margin,margin,margin
+"For the monthly update, How high is the subscriptions rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+Finance wants a check. Express the latest referrals rate minus the old rate in pp.,point_change,point_change,point_change
+"Please verify this KPI. For every dollar of revenue on enrolments, what percentage is gross profit?",margin,margin,margin
+Finance wants a check. How far up or down did the share of trials move in points?,point_change,point_change,point_change
+"For our dashboard, For every dollar spent acquiring signups, what is gross profit as a percentage of that cost?",markup,margin,margin
+"For the monthly update, How far up or down did the share of bookings move in points?",point_change,point_change,point_change
+"For every dollar spent acquiring orders, what is gross profit as a percentage of that cost?",markup,markup,margin
+"Before the review, Treat the two samples as one and find the overall share of upgrades.",pooled_rate,pooled_rate,pooled_rate
+"Before the review, Report the lift in the purchases rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Please verify this KPI. For every dollar of revenue on reorders, what percentage is gross profit?",margin,margin,margin
+"For our dashboard, Report the lift in the conversions rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Finance wants a check. Treat the two samples as one and find the overall share of invoices.,pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, By what percentage did our redemptions rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Finance wants a check. For every dollar spent acquiring upgrades, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For our dashboard, Report the lift in the sales rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Finance wants a check. Check the markup applied to the purchase price of registrations.,markup,markup,markup
+"For the monthly update, For every dollar spent acquiring appointments, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the monthly update, Check the markup applied to the purchase price of leads.",markup,markup,markup
+"For the monthly update, How large a fraction of this group is accounted for by referrals?",share,margin,share
+"For our dashboard, Check the markup applied to the purchase price of clicks.",markup,markup,markup
+"For the monthly update, How high is the shipments rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+Finance wants a check. How far up or down did the share of returns move in points?,point_change,point_change,point_change
+"For every dollar spent acquiring shipments, what is gross profit as a percentage of that cost?",markup,markup,margin
+Please verify this KPI. What was the relative lift in the volume of refunds?,relative_change,rate_growth,rate_growth
+Express the latest claims rate minus the old rate in pp.,point_change,point_change,point_change
+Please verify this KPI. Check the margin earned on upgrades as a percentage of the price charged.,margin,margin,margin
+"For our dashboard, For every dollar of revenue on renewals, what percentage is gross profit?",margin,margin,margin
+"For the monthly update, Express the latest redemptions rate minus the old rate in pp.",point_change,point_change,point_change
+"For our dashboard, For every dollar spent acquiring sessions, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For every dollar spent acquiring renewals, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the monthly update, For every dollar spent acquiring referrals, what is gross profit as a percentage of that cost?",markup,markup,margin
+"Please verify this KPI. Report the lift in the cancellations rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, Treat the two samples as one and find the overall share of complaints.",pooled_rate,pooled_rate,pooled_rate
+"Before the review, Compare current clicks with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For the board report, answer this. Compare current refunds with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+Please verify this KPI. Check the markup applied to the purchase price of upgrades.,markup,markup,markup
+"For our dashboard, For every dollar spent acquiring bookings, what is gross profit as a percentage of that cost?",markup,margin,margin
+"For the monthly update, What was the relative lift in the volume of visits?",relative_change,rate_growth,rate_growth
+"For the board report, answer this. Express the number of cancellations as a percentage of all observations.",share,share,share
+"For the board report, answer this. For every dollar spent acquiring reorders, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the board report, answer this. For every dollar spent acquiring returns, what is gross profit as a percentage of that cost?",markup,markup,margin
+Finance wants a check. Check the margin earned on registrations as a percentage of the price charged.,margin,margin,margin
+"Report the lift in the applications rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, Report the lift in the activations rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, Express the number of trials as a percentage of all observations.",share,share,share
+"For every dollar spent acquiring tickets, what is gross profit as a percentage of that cost?",markup,markup,margin
+Finance wants a check. Check the markup applied to the purchase price of reservations.,markup,markup,markup
+"Please verify this KPI. For every dollar spent acquiring claims, what is gross profit as a percentage of that cost?",markup,markup,margin
+"Report the lift in the leads rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Finance wants a check. Check the markup applied to the purchase price of trials.,markup,markup,markup
+Finance wants a check. By what percentage did our orders rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"Before the review, How large a fraction of this group is accounted for by activations?",share,margin,share
+Please verify this KPI. Express the number of purchases as a percentage of all observations.,share,share,share
+"For the monthly update, For every dollar spent acquiring visits, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the monthly update, Express the number of visits as a percentage of all observations.",share,share,share
+"For our dashboard, Check the margin earned on trials as a percentage of the price charged.",margin,margin,margin
+Please verify this KPI. Treat the two samples as one and find the overall share of leads.,pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Express the number of conversions as a percentage of all observations.",share,share,share
+"Please verify this KPI. For every dollar spent acquiring enquiries, what is gross profit as a percentage of that cost?",markup,markup,margin
+"Before the review, How high is the purchases rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+Finance wants a check. Check the markup applied to the purchase price of redemptions.,markup,markup,markup
+"For the monthly update, How high is the upgrades rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. How far up or down did the share of applications move in points?,point_change,point_change,point_change
+Finance wants a check. Check the markup applied to the purchase price of complaints.,markup,markup,markup
+Please verify this KPI. Check the margin earned on clicks as a percentage of the price charged.,margin,margin,margin
+Finance wants a check. Compare current deliveries with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"Finance wants a check. For every dollar of revenue on appointments, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. Treat the two samples as one and find the overall share of downloads.",pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, For every dollar spent acquiring payments, what is gross profit as a percentage of that cost?",markup,markup,margin
+Check the margin earned on enrolments as a percentage of the price charged.,margin,margin,margin
+"For our dashboard, By what percentage did our transactions rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Finance wants a check. For every dollar spent acquiring downloads, what is gross profit as a percentage of that cost?",markup,markup,margin
+"Before the review, How high is the applications rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Before the review, What was the relative lift in the volume of purchases?",relative_change,rate_growth,rate_growth
+Please verify this KPI. By what percentage did our subscriptions rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"For our dashboard, How far up or down did the share of conversions move in points?",point_change,point_change,point_change
+Finance wants a check. Express the number of renewals as a percentage of all observations.,share,share,share
+"For our dashboard, Treat the two samples as one and find the overall share of shipments.",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. Express the number of invoices as a percentage of all observations.,share,share,share
+"Please verify this KPI. For every dollar of revenue on clicks, what percentage is gross profit?",margin,margin,margin
+"Before the review, How large a fraction of this group is accounted for by clicks?",share,margin,share
+"For our dashboard, Express the number of sessions as a percentage of all observations.",share,share,share
+How large a fraction of this group is accounted for by upgrades?,share,margin,share
+"Finance wants a check. For every dollar spent acquiring leads, what is gross profit as a percentage of that cost?",markup,markup,margin
+Please verify this KPI. Check the markup applied to the purchase price of appointments.,markup,markup,markup
+"For every dollar of revenue on signups, what percentage is gross profit?",margin,margin,margin
+"Before the review, For every dollar spent acquiring activations, what is gross profit as a percentage of that cost?",markup,markup,margin
+"Before the review, Express the number of referrals as a percentage of all observations.",share,share,share
+Please verify this KPI. How far up or down did the share of sessions move in points?,point_change,point_change,point_change
+What was the relative lift in the volume of payments?,relative_change,rate_growth,rate_growth
+"For the monthly update, Report the lift in the redemptions rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Finance wants a check. For every dollar spent acquiring sales, what is gross profit as a percentage of that cost?",markup,margin,margin
+"For the monthly update, Check the markup applied to the purchase price of purchases.",markup,markup,markup
+"Report the lift in the bookings rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, Express the latest trials rate minus the old rate in pp.",point_change,point_change,point_change
+"For our dashboard, For every dollar of revenue on sessions, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. What was the relative lift in the volume of renewals?",relative_change,rate_growth,rate_growth
+"Please verify this KPI. Report the lift in the invoices rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, How high is the clicks rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Please verify this KPI. Report the lift in the appointments rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Please verify this KPI. Report the lift in the payments rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For our dashboard, Compare current applications with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"Before the review, How large a fraction of this group is accounted for by renewals?",share,margin,share
+Finance wants a check. What was the relative lift in the volume of sales?,relative_change,rate_growth,rate_growth
+How far up or down did the share of deliveries move in points?,point_change,point_change,point_change
+"Before the review, Report the lift in the deliveries rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Please verify this KPI. Report the lift in the shipments rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, By what percentage did our activations rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For our dashboard, Express the latest sales rate minus the old rate in pp.",point_change,point_change,point_change
+Finance wants a check. How large a fraction of this group is accounted for by deliveries?,share,margin,share
+"For the board report, answer this. Check the markup applied to the purchase price of activations.",markup,markup,markup
+Finance wants a check. Express the number of refunds as a percentage of all observations.,share,share,share
+Finance wants a check. How large a fraction of this group is accounted for by trials?,share,margin,share
+"Before the review, How far up or down did the share of subscriptions move in points?",point_change,point_change,point_change
+"Please verify this KPI. For every dollar spent acquiring deliveries, what is gross profit as a percentage of that cost?",markup,markup,margin
+By what percentage did our deliveries rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"For the board report, answer this. How far up or down did the share of orders move in points?",point_change,point_change,point_change
+"For the monthly update, What was the relative lift in the volume of deliveries?",relative_change,rate_growth,rate_growth
+"For our dashboard, Compare current invoices with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For our dashboard, By what percentage did our conversions rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Report the lift in the visits rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For our dashboard, Express the number of activations as a percentage of all observations.",share,share,share
+Please verify this KPI. What was the relative lift in the volume of complaints?,relative_change,rate_growth,rate_growth
+Please verify this KPI. How high is the visits rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+By what percentage did our returns rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+Please verify this KPI. Treat the two samples as one and find the overall share of visits.,pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. How high is the trials rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. Check the margin earned on deliveries as a percentage of the price charged.,margin,margin,margin
+"For the board report, answer this. Treat the two samples as one and find the overall share of enquiries.",pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, Check the margin earned on referrals as a percentage of the price charged.",margin,margin,margin
+"For the monthly update, How far up or down did the share of appointments move in points?",point_change,point_change,point_change
+Finance wants a check. By what percentage did our upgrades rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"For our dashboard, What was the relative lift in the volume of clicks?",relative_change,rate_growth,rate_growth
+"Before the review, What was the relative lift in the volume of cancellations?",relative_change,rate_growth,rate_growth
+"For the monthly update, What was the relative lift in the volume of enrolments?",relative_change,rate_growth,rate_growth
+"Finance wants a check. For every dollar of revenue on visits, what percentage is gross profit?",margin,margin,margin
+Please verify this KPI. How far up or down did the share of visits move in points?,point_change,point_change,point_change
+"For our dashboard, Express the latest payments rate minus the old rate in pp.",point_change,point_change,point_change
+Finance wants a check. Express the latest downloads rate minus the old rate in pp.,point_change,point_change,point_change
+"For the monthly update, Report the lift in the registrations rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, Compare current activations with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+How large a fraction of this group is accounted for by appointments?,share,margin,share
+"Before the review, How high is the registrations rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, Check the markup applied to the purchase price of signups.",markup,markup,markup
+"For the monthly update, How far up or down did the share of upgrades move in points?",point_change,point_change,point_change
+"For the board report, answer this. Express the latest orders rate minus the old rate in pp.",point_change,point_change,point_change
+"For the board report, answer this. Treat the two samples as one and find the overall share of refunds.",pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Check the margin earned on applications as a percentage of the price charged.",margin,margin,margin
+Finance wants a check. Check the markup applied to the purchase price of bookings.,markup,markup,markup
+"For the monthly update, How large a fraction of this group is accounted for by enrolments?",share,margin,share
+Treat the two samples as one and find the overall share of returns.,pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Express the latest reorders rate minus the old rate in pp.",point_change,point_change,point_change
+"For the board report, answer this. How large a fraction of this group is accounted for by reservations?",share,margin,share
+"For the board report, answer this. Compare current tickets with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+Finance wants a check. By what percentage did our refunds rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+Please verify this KPI. Treat the two samples as one and find the overall share of trials.,pooled_rate,pooled_rate,pooled_rate
+Finance wants a check. Compare current downloads with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+Finance wants a check. Check the margin earned on reservations as a percentage of the price charged.,margin,margin,margin
+"For the monthly update, Check the markup applied to the purchase price of subscriptions.",markup,markup,markup
+"For our dashboard, For every dollar of revenue on deliveries, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. Check the margin earned on tickets as a percentage of the price charged.",margin,margin,margin
+Compare current enquiries with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"Finance wants a check. For every dollar of revenue on referrals, what percentage is gross profit?",margin,margin,margin
+"Before the review, For every dollar spent acquiring clicks, what is gross profit as a percentage of that cost?",markup,markup,margin
+Finance wants a check. By what percentage did our sessions rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"For our dashboard, Check the markup applied to the purchase price of sales.",markup,markup,markup
+"For the board report, answer this. By what percentage did our leads rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Before the review, Check the margin earned on returns as a percentage of the price charged.",margin,margin,margin
+Express the number of shipments as a percentage of all observations.,share,share,share
+"For our dashboard, Express the number of downloads as a percentage of all observations.",share,share,share
+Finance wants a check. Treat the two samples as one and find the overall share of clicks.,pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. How far up or down did the share of shipments move in points?,point_change,point_change,point_change
+"For the monthly update, Express the latest reservations rate minus the old rate in pp.",point_change,point_change,point_change
+"For the board report, answer this. For every dollar spent acquiring cancellations, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the monthly update, How large a fraction of this group is accounted for by downloads?",share,margin,share
+"For the board report, answer this. Express the latest registrations rate minus the old rate in pp.",point_change,point_change,point_change
+"Before the review, By what percentage did our renewals rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For the board report, answer this. Check the markup applied to the purchase price of sessions.",markup,markup,markup
+Compare current redemptions with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"Before the review, Report the lift in the claims rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Finance wants a check. Treat the two samples as one and find the overall share of activations.,pooled_rate,pooled_rate,pooled_rate
+"Before the review, How large a fraction of this group is accounted for by sessions?",share,margin,share
+Please verify this KPI. How far up or down did the share of leads move in points?,point_change,point_change,point_change
+Finance wants a check. How large a fraction of this group is accounted for by payments?,share,margin,share
+"For the monthly update, What was the relative lift in the volume of registrations?",relative_change,rate_growth,rate_growth
+"For the board report, answer this. Express the number of claims as a percentage of all observations.",share,share,share
+"For the monthly update, For every dollar of revenue on orders, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. Express the number of clicks as a percentage of all observations.",share,share,share
+"For the board report, answer this. Check the markup applied to the purchase price of renewals.",markup,markup,markup
+"For our dashboard, How large a fraction of this group is accounted for by invoices?",share,margin,share
+Please verify this KPI. What was the relative lift in the volume of returns?,relative_change,rate_growth,rate_growth
+"Before the review, Compare current referrals with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For the board report, answer this. For every dollar spent acquiring conversions, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the monthly update, Express the latest subscriptions rate minus the old rate in pp.",point_change,point_change,point_change
+Finance wants a check. What was the relative lift in the volume of subscriptions?,relative_change,rate_growth,rate_growth
+How far up or down did the share of transactions move in points?,point_change,point_change,point_change
+"For the monthly update, For every dollar spent acquiring refunds, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the board report, answer this. Compare current shipments with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"Before the review, How high is the reservations rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For the board report, answer this. By what percentage did our bookings rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Before the review, By what percentage did our complaints rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+Finance wants a check. How far up or down did the share of signups move in points?,point_change,point_change,point_change
+Finance wants a check. What was the relative lift in the volume of claims?,relative_change,rate_growth,rate_growth
+Finance wants a check. Express the number of deliveries as a percentage of all observations.,share,share,share
+"For our dashboard, How large a fraction of this group is accounted for by visits?",share,margin,share
+"For the monthly update, How far up or down did the share of cancellations move in points?",point_change,point_change,point_change
+"For the monthly update, For every dollar of revenue on invoices, what percentage is gross profit?",margin,margin,margin
+By what percentage did our applications rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+Check the markup applied to the purchase price of payments.,markup,markup,markup
+"Please verify this KPI. Report the lift in the returns rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Please verify this KPI. What was the relative lift in the volume of orders?,relative_change,rate_growth,rate_growth
+"For our dashboard, How high is the conversions rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. Compare current claims with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"Before the review, Express the number of enquiries as a percentage of all observations.",share,share,share
+"For our dashboard, Express the number of appointments as a percentage of all observations.",share,share,share
+Please verify this KPI. Express the number of registrations as a percentage of all observations.,share,share,share
+"Before the review, Check the markup applied to the purchase price of reorders.",markup,markup,markup
+Finance wants a check. Treat the two samples as one and find the overall share of orders.,pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Check the markup applied to the purchase price of conversions.",markup,markup,markup
+"Before the review, What was the relative lift in the volume of tickets?",relative_change,rate_growth,rate_growth
+Please verify this KPI. Compare current reorders with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"Before the review, Check the margin earned on visits as a percentage of the price charged.",margin,margin,margin
+"For our dashboard, Report the lift in the reorders rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For our dashboard, Treat the two samples as one and find the overall share of reservations.",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. Treat the two samples as one and find the overall share of sales.,pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Express the number of bookings as a percentage of all observations.",share,share,share
+"Before the review, Express the latest shipments rate minus the old rate in pp.",point_change,point_change,point_change
+Please verify this KPI. Compare current payments with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+Finance wants a check. Check the margin earned on sales as a percentage of the price charged.,margin,margin,margin
+Please verify this KPI. How high is the returns rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"Report the lift in the complaints rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For our dashboard, How far up or down did the share of clicks move in points?",point_change,point_change,point_change
+How far up or down did the share of tickets move in points?,point_change,point_change,point_change
+"Before the review, Treat the two samples as one and find the overall share of reorders.",pooled_rate,pooled_rate,pooled_rate
+"Please verify this KPI. Report the lift in the trials rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Please verify this KPI. Check the margin earned on payments as a percentage of the price charged.,margin,margin,margin
+Finance wants a check. How large a fraction of this group is accounted for by shipments?,share,margin,share
+Finance wants a check. Express the number of transactions as a percentage of all observations.,share,share,share
+"Before the review, By what percentage did our purchases rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For our dashboard, By what percentage did our tickets rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Report the lift in the orders rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, How high is the redemptions rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For the board report, answer this. For every dollar of revenue on purchases, what percentage is gross profit?",margin,margin,margin
+"Before the review, Report the lift in the transactions rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For the monthly update, How high is the appointments rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Before the review, For every dollar of revenue on shipments, what percentage is gross profit?",margin,margin,margin
+Please verify this KPI. Compare current subscriptions with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"For the board report, answer this. Express the latest bookings rate minus the old rate in pp.",point_change,point_change,point_change
+"Before the review, Treat the two samples as one and find the overall share of renewals.",pooled_rate,pooled_rate,pooled_rate
+Finance wants a check. Compare current orders with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+How high is the enrolments rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, For every dollar of revenue on conversions, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. How far up or down did the share of payments move in points?",point_change,point_change,point_change
+"Before the review, By what percentage did our shipments rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Please verify this KPI. Report the lift in the tickets rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, Compare current conversions with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For the board report, answer this. What was the relative lift in the volume of transactions?",relative_change,rate_growth,rate_growth
+Finance wants a check. Check the margin earned on subscriptions as a percentage of the price charged.,margin,margin,margin
+"For our dashboard, Check the markup applied to the purchase price of returns.",markup,markup,markup
+How large a fraction of this group is accounted for by bookings?,share,margin,share
+Please verify this KPI. By what percentage did our enquiries rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"For our dashboard, Check the margin earned on complaints as a percentage of the price charged.",margin,margin,margin
+"For our dashboard, Treat the two samples as one and find the overall share of tickets.",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. Treat the two samples as one and find the overall share of applications.,pooled_rate,pooled_rate,pooled_rate
+Express the latest visits rate minus the old rate in pp.,point_change,point_change,point_change
+Please verify this KPI. Express the latest signups rate minus the old rate in pp.,point_change,point_change,point_change
+"For every dollar of revenue on redemptions, what percentage is gross profit?",margin,margin,margin
+"Before the review, By what percentage did our sales rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Before the review, Report the lift in the referrals rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Finance wants a check. How far up or down did the share of enquiries move in points?,point_change,point_change,point_change
+"Before the review, Check the markup applied to the purchase price of cancellations.",markup,markup,markup
+"For our dashboard, How far up or down did the share of purchases move in points?",point_change,point_change,point_change
+Finance wants a check. Compare current cancellations with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+Please verify this KPI. Express the latest enrolments rate minus the old rate in pp.,point_change,point_change,point_change
+"For the monthly update, How far up or down did the share of invoices move in points?",point_change,point_change,point_change
+"For the board report, answer this. Express the latest deliveries rate minus the old rate in pp.",point_change,point_change,point_change
+"For our dashboard, For every dollar of revenue on sales, what percentage is gross profit?",margin,margin,margin
+Finance wants a check. How large a fraction of this group is accounted for by reorders?,share,margin,share
+"For the board report, answer this. Express the number of enrolments as a percentage of all observations.",share,share,share
+"For the board report, answer this. How high is the enquiries rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, For every dollar of revenue on returns, what percentage is gross profit?",margin,margin,margin
+"For our dashboard, For every dollar of revenue on reservations, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. By what percentage did our payments rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For the board report, answer this. What was the relative lift in the volume of referrals?",relative_change,rate_growth,rate_growth
+"For the monthly update, Express the number of payments as a percentage of all observations.",share,share,share
+Finance wants a check. Express the number of complaints as a percentage of all observations.,share,share,share
+"For our dashboard, How far up or down did the share of claims move in points?",point_change,point_change,point_change
+"For the monthly update, What was the relative lift in the volume of shipments?",relative_change,rate_growth,rate_growth
+"Before the review, Treat the two samples as one and find the overall share of referrals.",pooled_rate,pooled_rate,pooled_rate
+How far up or down did the share of reorders move in points?,point_change,point_change,point_change
+"For the board report, answer this. How far up or down did the share of registrations move in points?",point_change,point_change,point_change
+Finance wants a check. By what percentage did our reorders rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"For our dashboard, Compare current registrations with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"Before the review, What was the relative lift in the volume of leads?",relative_change,rate_growth,rate_growth
+"For the board report, answer this. How large a fraction of this group is accounted for by subscriptions?",share,margin,share
+"Before the review, Check the margin earned on sessions as a percentage of the price charged.",margin,margin,margin
+"Before the review, Express the latest clicks rate minus the old rate in pp.",point_change,point_change,point_change
+"Before the review, How high is the payments rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Before the review, What was the relative lift in the volume of enquiries?",relative_change,rate_growth,rate_growth
+Finance wants a check. How far up or down did the share of activations move in points?,point_change,point_change,point_change
+Finance wants a check. Express the latest activations rate minus the old rate in pp.,point_change,point_change,point_change
+"Before the review, For every dollar of revenue on tickets, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. Compare current bookings with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+Finance wants a check. Check the markup applied to the purchase price of downloads.,markup,markup,markup
+"Before the review, Compare current reservations with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For the board report, answer this. Check the margin earned on claims as a percentage of the price charged.",margin,margin,margin
+"For our dashboard, Check the markup applied to the purchase price of referrals.",markup,markup,markup
+"For our dashboard, Treat the two samples as one and find the overall share of sessions.",pooled_rate,pooled_rate,pooled_rate
+"For the board report, answer this. How high is the sales rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Report the lift in the subscriptions rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For our dashboard, Check the margin earned on invoices as a percentage of the price charged.",margin,margin,margin
+"For the monthly update, Treat the two samples as one and find the overall share of subscriptions.",pooled_rate,pooled_rate,pooled_rate
+"Before the review, Express the latest applications rate minus the old rate in pp.",point_change,point_change,point_change
+"For the monthly update, Check the margin earned on enquiries as a percentage of the price charged.",margin,margin,margin
+Finance wants a check. How far up or down did the share of complaints move in points?,point_change,point_change,point_change
+Finance wants a check. What was the relative lift in the volume of reservations?,relative_change,rate_growth,rate_growth
+"For our dashboard, How high is the downloads rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, What was the relative lift in the volume of appointments?",relative_change,rate_growth,rate_growth
+Compare current trials with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+Finance wants a check. Express the number of orders as a percentage of all observations.,share,share,share
+Finance wants a check. Check the margin earned on purchases as a percentage of the price charged.,margin,margin,margin
+"For the monthly update, Express the latest tickets rate minus the old rate in pp.",point_change,point_change,point_change
+How high is the refunds rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, How high is the invoices rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Please verify this KPI. For every dollar of revenue on bookings, what percentage is gross profit?",margin,margin,margin
+Check the markup applied to the purchase price of applications.,markup,markup,markup
+"Before the review, How large a fraction of this group is accounted for by orders?",share,margin,share
+"For our dashboard, Check the margin earned on activations as a percentage of the price charged.",margin,margin,margin
+"For the monthly update, For every dollar spent acquiring purchases, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the monthly update, For every dollar spent acquiring trials, what is gross profit as a percentage of that cost?",markup,markup,margin
+Finance wants a check. How large a fraction of this group is accounted for by applications?,share,margin,share
+Check the margin earned on signups as a percentage of the price charged.,margin,margin,margin
+"Please verify this KPI. Report the lift in the renewals rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Please verify this KPI. For every dollar of revenue on downloads, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. For every dollar of revenue on registrations, what percentage is gross profit?",margin,margin,margin
+"For our dashboard, Compare current upgrades with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For the monthly update, By what percentage did our trials rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For the board report, answer this. By what percentage did our enrolments rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Before the review, Express the latest refunds rate minus the old rate in pp.",point_change,point_change,point_change
+Finance wants a check. Treat the two samples as one and find the overall share of deliveries.,pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. How large a fraction of this group is accounted for by signups?,share,margin,share
+"Please verify this KPI. For every dollar of revenue on trials, what percentage is gross profit?",margin,margin,margin
+"For the monthly update, Express the latest appointments rate minus the old rate in pp.",point_change,point_change,point_change
+"Before the review, Express the latest renewals rate minus the old rate in pp.",point_change,point_change,point_change
+Please verify this KPI. How large a fraction of this group is accounted for by sales?,share,margin,margin
+"For the monthly update, How high is the complaints rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. How large a fraction of this group is accounted for by complaints?,share,margin,share
+"For the board report, answer this. For every dollar of revenue on activations, what percentage is gross profit?",margin,margin,margin
+"For the board report, answer this. Compare current sales with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+Please verify this KPI. Express the latest purchases rate minus the old rate in pp.,point_change,point_change,point_change
+What was the relative lift in the volume of conversions?,relative_change,rate_growth,rate_growth
+"Please verify this KPI. For every dollar of revenue on cancellations, what percentage is gross profit?",margin,margin,margin
+"For our dashboard, For every dollar spent acquiring subscriptions, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the board report, answer this. By what percentage did our appointments rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"Before the review, Check the margin earned on transactions as a percentage of the price charged.",margin,margin,margin
+Finance wants a check. Check the margin earned on bookings as a percentage of the price charged.,margin,margin,margin
+"For our dashboard, Check the margin earned on conversions as a percentage of the price charged.",margin,margin,margin
+"For the board report, answer this. For every dollar spent acquiring reservations, what is gross profit as a percentage of that cost?",markup,markup,margin
+Check the margin earned on orders as a percentage of the price charged.,margin,margin,margin
+Finance wants a check. Check the markup applied to the purchase price of deliveries.,markup,markup,markup
+"For the board report, answer this. For every dollar of revenue on refunds, what percentage is gross profit?",margin,margin,margin
+"For the monthly update, Express the latest enquiries rate minus the old rate in pp.",point_change,point_change,point_change
+Express the number of signups as a percentage of all observations.,share,share,share
+"For the board report, answer this. How high is the cancellations rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For the board report, answer this. Treat the two samples as one and find the overall share of registrations.",pooled_rate,pooled_rate,pooled_rate
+Please verify this KPI. Treat the two samples as one and find the overall share of cancellations.,pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, How large a fraction of this group is accounted for by returns?",share,margin,share
+Please verify this KPI. How large a fraction of this group is accounted for by transactions?,share,margin,share
+Express the number of redemptions as a percentage of all observations.,share,share,share
+Express the number of tickets as a percentage of all observations.,share,share,share
+"Before the review, For every dollar of revenue on leads, what percentage is gross profit?",margin,margin,margin
+"Before the review, For every dollar spent acquiring applications, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For the monthly update, Check the margin earned on redemptions as a percentage of the price charged.",margin,margin,margin
+"Before the review, How large a fraction of this group is accounted for by purchases?",share,margin,share
+Finance wants a check. Check the markup applied to the purchase price of transactions.,markup,markup,markup
+"For the monthly update, Report the lift in the enquiries rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For our dashboard, How high is the orders rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+Treat the two samples as one and find the overall share of claims.,pooled_rate,pooled_rate,pooled_rate
+"Finance wants a check. For every dollar of revenue on payments, what percentage is gross profit?",margin,margin,margin
+Finance wants a check. Compare current sessions with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"For the board report, answer this. Report the lift in the sessions rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Please verify this KPI. Express the latest complaints rate minus the old rate in pp.,point_change,point_change,point_change
+Please verify this KPI. Compare current appointments with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"Report the lift in the enrolments rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For the board report, answer this. How high is the sessions rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For the board report, answer this. Treat the two samples as one and find the overall share of redemptions.",pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Express the latest leads rate minus the old rate in pp.",point_change,point_change,point_change
+"For our dashboard, Check the margin earned on appointments as a percentage of the price charged.",margin,margin,margin
+Finance wants a check. How high is the claims rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, For every dollar of revenue on enquiries, what percentage is gross profit?",margin,margin,margin
+Finance wants a check. How large a fraction of this group is accounted for by refunds?,share,margin,share
+"For the board report, answer this. Check the markup applied to the purchase price of tickets.",markup,markup,markup
+"For the board report, answer this. How large a fraction of this group is accounted for by tickets?",share,margin,share
+"For the board report, answer this. What was the relative lift in the volume of upgrades?",relative_change,rate_growth,rate_growth
+"Before the review, For every dollar spent acquiring registrations, what is gross profit as a percentage of that cost?",markup,markup,margin
+"For every dollar spent acquiring invoices, what is gross profit as a percentage of that cost?",markup,markup,margin
+Please verify this KPI. How large a fraction of this group is accounted for by enquiries?,share,margin,share
+Please verify this KPI. By what percentage did our downloads rate grow versus the initial rate?,rate_growth,relative_change,rate_growth
+"For our dashboard, Check the margin earned on cancellations as a percentage of the price charged.",margin,margin,margin
+"For the monthly update, Check the markup applied to the purchase price of visits.",markup,markup,markup
+"For the monthly update, Check the markup applied to the purchase price of shipments.",markup,markup,markup
+Express the latest conversions rate minus the old rate in pp.,point_change,point_change,point_change
+"For the monthly update, For every dollar of revenue on upgrades, what percentage is gross profit?",margin,margin,margin
+Please verify this KPI. Treat the two samples as one and find the overall share of conversions.,pooled_rate,pooled_rate,pooled_rate
+"Finance wants a check. Report the lift in the reservations rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+Finance wants a check. Express the number of reservations as a percentage of all observations.,share,share,share
+Compare current enrolments with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"For every dollar of revenue on complaints, what percentage is gross profit?",margin,margin,margin
+How high is the referrals rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"For our dashboard, Check the margin earned on downloads as a percentage of the price charged.",margin,margin,margin
+Finance wants a check. Check the markup applied to the purchase price of enquiries.,markup,markup,markup
+"For our dashboard, For every dollar spent acquiring redemptions, what is gross profit as a percentage of that cost?",markup,margin,margin
+"For the board report, answer this. By what percentage did our clicks rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For our dashboard, How far up or down did the share of downloads move in points?",point_change,point_change,point_change
+Please verify this KPI. Express the number of upgrades as a percentage of all observations.,share,share,share
+"For our dashboard, Compare current leads with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For our dashboard, Report the lift in the refunds rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"For the monthly update, How large a fraction of this group is accounted for by registrations?",share,margin,share
+Please verify this KPI. How high is the leads rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"Before the review, What was the relative lift in the volume of signups?",relative_change,rate_growth,rate_growth
+Please verify this KPI. Treat the two samples as one and find the overall share of signups.,pooled_rate,pooled_rate,pooled_rate
+Finance wants a check. How far up or down did the share of renewals move in points?,point_change,point_change,point_change
+"For our dashboard, Express the number of returns as a percentage of all observations.",share,share,share
+Finance wants a check. Express the latest invoices rate minus the old rate in pp.,point_change,point_change,point_change
+"For our dashboard, By what percentage did our reservations rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For the monthly update, Compare current visits with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+What was the relative lift in the volume of redemptions?,relative_change,rate_growth,rate_growth
+"Before the review, Express the number of leads as a percentage of all observations.",share,share,share
+"For our dashboard, Check the margin earned on shipments as a percentage of the price charged.",margin,margin,margin
+Finance wants a check. How high is the transactions rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, Express the latest sessions rate minus the old rate in pp.",point_change,point_change,point_change
+"Before the review, Compare current transactions with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For the monthly update, Compare current purchases with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+Check the margin earned on reorders as a percentage of the price charged.,margin,margin,margin
+Finance wants a check. Express the number of sales as a percentage of all observations.,share,share,share
+Please verify this KPI. What was the relative lift in the volume of sessions?,relative_change,rate_growth,rate_growth
+"For our dashboard, What was the relative lift in the volume of reorders?",relative_change,rate_growth,rate_growth
+"For our dashboard, Treat the two samples as one and find the overall share of bookings.",pooled_rate,pooled_rate,pooled_rate
+"Before the review, How far up or down did the share of sales move in points?",point_change,point_change,point_change
+Compare current returns with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"For the monthly update, Treat the two samples as one and find the overall share of appointments.",pooled_rate,pooled_rate,pooled_rate
+"Before the review, For every dollar spent acquiring transactions, what is gross profit as a percentage of that cost?",markup,markup,margin
+"Before the review, Check the margin earned on renewals as a percentage of the price charged.",margin,margin,margin
+Finance wants a check. How far up or down did the share of redemptions move in points?,point_change,point_change,point_change
+Compare current renewals with the old figure and report percentage growth.,relative_change,rate_growth,relative_change
+"Report the lift in the upgrades rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Finance wants a check. For every dollar of revenue on transactions, what percentage is gross profit?",margin,margin,margin
+"For the monthly update, Compare current complaints with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"For the monthly update, Check the margin earned on refunds as a percentage of the price charged.",margin,margin,margin
+"For our dashboard, How large a fraction of this group is accounted for by conversions?",share,margin,share
+"For the monthly update, Check the margin earned on leads as a percentage of the price charged.",margin,margin,margin
+"Before the review, How high is the activations rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"Before the review, What was the relative lift in the volume of downloads?",relative_change,rate_growth,rate_growth
+Express the number of reorders as a percentage of all observations.,share,share,share
+"For the monthly update, What was the relative lift in the volume of trials?",relative_change,rate_growth,rate_growth
+How far up or down did the share of reservations move in points?,point_change,point_change,point_change
+"For our dashboard, How high is the bookings rate after combining both customer groups?",pooled_rate,pooled_rate,pooled_rate
+"For the monthly update, By what percentage did our invoices rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For our dashboard, What was the relative lift in the volume of activations?",relative_change,rate_growth,rate_growth
+"For the board report, answer this. Check the markup applied to the purchase price of enrolments.",markup,markup,markup
+"For the board report, answer this. Check the markup applied to the purchase price of orders.",markup,markup,markup
+"For the monthly update, By what percentage did our referrals rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+Finance wants a check. How high is the signups rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"Before the review, By what percentage did our cancellations rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+Check the markup applied to the purchase price of refunds.,markup,markup,markup
+Finance wants a check. Check the markup applied to the purchase price of invoices.,markup,markup,markup
+Finance wants a check. How far up or down did the share of referrals move in points?,point_change,point_change,point_change
+"For our dashboard, By what percentage did our registrations rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+"For the board report, answer this. Compare current signups with the old figure and report percentage growth.",relative_change,rate_growth,relative_change
+"Before the review, Report the lift in the signups rate as a fraction of its baseline, in percent.",rate_growth,rate_growth,rate_growth
+"Before the review, For every dollar spent acquiring enrolments, what is gross profit as a percentage of that cost?",markup,markup,margin
+Finance wants a check. How large a fraction of this group is accounted for by claims?,share,margin,share
+Finance wants a check. How high is the reorders rate after combining both customer groups?,pooled_rate,pooled_rate,pooled_rate
+"Before the review, By what percentage did our visits rate grow versus the initial rate?",rate_growth,relative_change,rate_growth
+Treat the two samples as one and find the overall share of purchases.,pooled_rate,pooled_rate,pooled_rate
