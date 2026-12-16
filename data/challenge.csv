@@ -1,0 +1,29 @@
+question,reference
+"After a price cut, gross profit is what fraction of the money collected from customers?",margin
+"On a sale of 120 that cost 90, what is the profit margin?",margin
+"Of each pound we bill, how much is left after paying for the goods?",margin
+"Show gross profitability normalized by the top line.",margin
+"The purchase price was 90, the selling price 120. How much did we add as a percentage of cost?",markup
+"Express the gross profit as a fraction of what we paid the supplier.",markup
+"Calculate the reseller's markup on this device.",markup
+"What percentage above our acquisition cost is the listed price?",markup
+"How much did bookings expand versus last year, in percent?",relative_change
+"Did the number of signups double? Give me percentage growth in the count.",relative_change
+"What's the percent change from 410 tickets to 380 tickets?",relative_change
+"Evaluate the lift in revenue against last quarter as a percent of prior revenue.",relative_change
+"How much has our click-through rate risen in percentage terms relative to last week?",rate_growth
+"Conversion went from 8% to 10%. What is the percent increase relative to 8%?",rate_growth
+"Measure the relative lift in customer retention rate between variants.",rate_growth
+"Give me the proportional improvement in our checkout success rate.",rate_growth
+"Churn went from 5% to 4%. What's the signed move in percentage points?",point_change
+"How many pp did customer satisfaction lose?",point_change
+"Express this month's click rate less last month's as a point difference.",point_change
+"Compute the percentage-point gap between the two observed win rates.",point_change
+"Get the approval rate for East and West taken together.",pooled_rate
+"Combine all visitors and all checkouts for both devices and give one rate.",pooled_rate
+"Each clinic has a different number of appointments. Calculate a volume-weighted no-show rate.",pooled_rate
+"Pool both experimental groups to get one conversion percentage.",pooled_rate
+"What percentage of our invoices are overdue?",share
+"How many out of every hundred support tickets were reopened?",share
+"Determine the share of first-time customers in March.",share
+"Express domestic revenue as a fraction of worldwide revenue.",share

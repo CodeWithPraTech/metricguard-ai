@@ -4,7 +4,9 @@
 
 MetricGuard asks which metric the analyst means, suggests a formula from the English question, then checks the reported value against structured counts. The analyst can review the denominator, change the formula and rerun the check.
 
-## Try the local demo
+## Try the demo
+
+Download [the self-contained HTML demo](docs/index.html) using GitHub's **Download raw file** button and open it directly in a modern browser. All calculations and model inference run on the device. To rebuild it from the weights and interface, run `python build_demo.py`.
 
 Clone this repository with Python 3.10 or newer. Inference uses the standard library and the included [open weights](weights.json).
 
@@ -76,6 +78,14 @@ The gain was **75 additional correct routes** or **14.88 percentage points** usi
 The source files use `instruction` and `response`. The shared instruction prefix lists every possible label, so the local vectorizer strips it before fitting. The label is determined by the frame. Adaption Visualize checked 288 training rows per label, zero invalid or missing labels and zero exact duplicate instructions. Adaptive Data was configured for English prompt rephrasing with single-label answers. The local benchmark uses the original generated splits.
 
 ## Reproduction
+
+### Adaption and ambiguity checks
+
+Adaptive Data received only the training split. Prompt rephrasing and metadata injection were enabled with a one-label blueprint. In a 100-row preview, 22 enhanced completions differed from the original labels. One example turned markup over acquisition cost into margin. The [AutoScientist starting configuration](adaption_recipe.json) therefore pairs enhanced prompts with original completions. Review adapted phrasing too, since a rewrite can change the intended denominator. The selected recipe uses Qwen3.5 2B with LoRA, rank 32, alpha 64, three epochs and learning rate 0.00005.
+
+For a separate check, run `python evaluate.py` on [28 individually written challenge questions](data/challenge.csv). The local classifier got 20 of 28 right (71.43%, macro-F1 0.7018). These examples were written after the synthetic benchmark run. They probe phrasing such as "out of every hundred" and "what we paid the supplier". Compare another model by saving its raw formula labels in row order, one per line, and running `python evaluate.py --predictions labels.txt`. Extra text or unknown labels count as errors. Keep reference answers out of prompts.
+
+### Local training
 
 Training was tested with Python 3.14. Run these commands in a fresh environment.
 
