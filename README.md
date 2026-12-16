@@ -1,5 +1,7 @@
 # MetricGuard AI
 
+[Open the live KPI checker](https://codewithpratech.github.io/metricguard-ai/) · [Download the trained weights](weights.json) · [Inspect the benchmark](predictions.csv)
+
 **A reproducible audit of business KPI claims.** A team reports that conversion improved by 50%. Conversions rose from 100 to 150, but the audience doubled from 1,000 to 2,000. Conversion went from 10% to 7.5%. That is a drop of 2.5 percentage points, or a relative decline of 25%.
 
 MetricGuard asks which metric the analyst means, suggests a formula from the English question, then checks the reported value against structured counts. The analyst can review the denominator, change the formula and rerun the check.
